@@ -28,7 +28,7 @@ class AeroplanesAPI(AbstractAPI):
     def __init__(self) -> None:
         self.__nominatim_url = "https://nominatim.openstreetmap.org/search"
         self.__opensky_url = "https://opensky-network.org/api/states/all"
-        self.__headers = {"User-Agent": "coursework-2 aeroplanes app"}
+        self.__headers = {"User-Agent": "coursework-3 aeroplanes app"}
         self.aeroplanes: list = []
         self.bounding_box: list[float] = []
 
